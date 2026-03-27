@@ -1,0 +1,430 @@
+
+
+.content-about {
+    padding:3% 0;
+    
+
+}
+hr{
+    margin: 2rem 5%;
+}
+h1{
+    font-size: 2.5rem;
+    text-align: center;
+}
+h2{
+    font-size: 2rem;
+}
+h3{
+    font-size: 1.75rem;
+}
+h4{
+    font-size: 1.5rem;
+}
+h5{
+    font-size: 1rem;
+    
+}
+
+
+.skills{
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.hard{
+    margin: 0 5%;
+    /* background-color: pink; */
+}
+.hard h3{
+
+    margin: 1rem 0;
+}
+
+.hard-container{
+    
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+.web-design{
+    /* background-color: red; */
+
+}
+.web-design h4, .programming h4, .networking h4, .database h4{
+    color: #00C9FD;
+    text-align: center;
+
+    padding: 1rem 0;
+}
+.web-design h2, .programming h2, .networking h2, .database h2{
+    color: black;
+    background-color: #00C9FD;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+}
+
+.soft-container{
+    width: 100%;
+    /* background-color: orange; */
+   
+}
+.soft-container ul{
+    list-style: none;
+    /* background-color: greenyellow; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.soft-container ul li{
+    /* background-color: pink; */
+    text-align: center;
+    margin: 0 1%;
+    font-size: 2rem;
+    color: #00C9FD;
+}
+
+
+.educ-bg {
+    display: flex;
+    justify-content: center;
+}
+.educbg-container{
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+    /* background-color: orange; */
+    margin: 1% 10%;
+
+}
+.educbg-container h1{
+    padding: 2rem 3rem;
+
+
+    /* background-color: orange; */
+}
+.educbg-container #plv_logo{
+    margin: 10px 0;
+    height: 125px;
+    width: auto;
+}
+.educbg-container #slcv_logo{
+    width: 150px;
+    height: auto;
+}
+.soft-container ul li,.educ-bg ul li{
+    font-size: 2rem;
+    padding: .5rem;
+    
+}
+#list{
+    /* background-color: red; */
+    margin-left: 5%;
+    list-style: none;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #00C9FD;
+    
+}
+
+/* testimonials */
+.testimonials-container{
+    margin: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items:flex-start;
+    text-align: center;
+    /* background-color: yellow; */
+}
+.test{
+    /* background-color: pink; */
+    margin: 0 .5rem;
+    width: 20%;
+
+}
+.test h5{
+    color: #00C9FD;
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+
+
+/* experiences */
+.experiences{
+    margin: 0 5%
+}
+
+.exp-container{
+    background-color:#0a7595;
+    margin: 1rem 1.5rem 1rem 1rem; /* top right bottom left */
+    display: flex;
+    justify-content: space-between;
+    border-radius: 1rem;
+
+
+}
+.exp-left{
+    width: 40%;
+    /* background-color: yellow; */
+    border-radius: 1rem;
+    display: flex;
+}
+.exp-left img{
+    margin: .5rem;
+    border-radius: 1rem;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.exp-right{
+    width: 60%;
+    /* background-color: plum; */
+    
+    margin-left: 1rem;
+    padding-left: 1rem;
+    border-left-width: 1rem;
+    border-left-style: dashed;
+}
+.exp-right h1{
+    margin: 2rem 0;
+}
+.exp-right h2{
+    margin-top: .5rem ;
+}
+.exp-right h5{
+    margin-right: .5rem;
+}
+.exp-left:hover{
+    cursor: pointer;
+}
+
+@media (max-width:1000px){
+    h1{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    h2{
+        font-size: 2rem;
+    }
+    h3{
+        font-size: 1.75rem;
+    }
+    h4{
+        font-size: 1.5rem;
+    }
+    h5{
+        font-size: 1rem;
+        
+    }
+    p{
+        font-size: 1.5rem;
+    }
+    .educ-bg ul li{
+        margin-left: 5%;
+        
+    }
+    #list{
+        margin-left: 10%;
+    }
+}
+@media (max-width:600px){
+    .content-about{
+        width: 100%;
+        padding: 0;    
+    }
+    .hard{
+        width: 90%;
+  
+        justify-content: center;
+        align-items: center;
+    }
+    .hard-container{
+        padding: 0;
+        margin: 0 5%;
+        width: 100%;
+        display: flex;
+        
+        flex-direction: column;
+        align-items: center;
+ 
+        
+        
+    }
+    .web-design h4, .programming h4, .networking h4, .database h4{
+        color: #00C9FD;
+        text-align: center;
+       
+        padding: 1rem 0;
+    }
+    .web-design h2, .programming h2, .networking h2, .database h2{
+        color: black;
+        background-color: #00C9FD;
+        border-radius: 1rem;
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        
+        margin-bottom: 1rem;
+    }
+    
+    .soft-container{
+        width: 100%;
+        /* background-color: orange; */
+       
+    }
+    .soft-container ul{
+        list-style: none;
+        /* background-color: greenyellow; */
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: column;
+        align-items: center;
+    }
+    .soft-container ul li{
+        /* background-color: pink; */
+        text-align: center;
+        margin: 0;
+        font-size: 0.5rem;
+        color: #00C9FD;
+    }
+    
+    
+    .educ-bg {
+        display: flex;
+        justify-content: center;
+    }
+    .educbg-container{
+        display: flex;
+        justify-content: space-between;
+        align-items:flex-start;
+        /* background-color: orange; */
+        margin: 1% 5px;
+    
+    }
+    .educbg-container h1{
+        padding: 2rem 1rem;
+        font-size: 2rem;
+    
+        /* background-color: orange; */
+    }
+    .educbg-container #plv_logo{
+        margin: 10px 0;
+        height: 60px;
+        width: auto;
+    }
+    .educbg-container #slcv_logo{
+        width: 70px;
+        height: auto;
+    }
+    .soft-container ul li,.educ-bg ul li{
+        font-size: 1rem;
+        padding: .5rem;
+        
+    }
+    #list{
+        /* background-color: red; */
+        margin-left: 5%;
+        list-style: none;
+        text-decoration: none;
+        font-size: 1rem;
+        color: #00C9FD;
+        
+    }
+
+    
+    /* testimonials */
+    .testimonials-container{
+        margin: 1rem 5%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items:flex-start;
+        text-align: center;
+        /* background-color: yellow; */
+    }
+    .test{
+        /* background-color: pink; */
+        margin: 0 .5rem;
+        width: 100%;
+    
+    }
+    .test h5{
+        color: #00C9FD;
+        font-weight: 600;
+        font-size: 1rem;
+        margin-top: 1rem;
+        margin-bottom: 3rem;
+    }
+    
+    
+    
+    /* experiences */
+    .experiences{
+        margin: 0;
+    }
+    
+    .exp-container{
+        background-color:#0a7595;
+        margin: 1rem 1.5rem 1rem 1rem; /* top right bottom left */
+        display: flex;
+        justify-content: space-between;
+        border-radius: 1rem;
+    
+    
+    }
+    .exp-left{
+        width: 50%;
+        /* background-color: yellow; */
+        border-radius: 1rem;
+        display: flex;
+    }
+    .exp-left img{
+        margin: .5rem;
+        border-radius: 1rem;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .exp-right{
+        width: 60%;
+        /* background-color: plum; */
+        
+        margin-left: 1rem;
+        padding-left: 1rem;
+        border-left-width: 0.5rem;
+        border-left-style: dashed;
+    }
+    .exp-right h1{
+        margin: 1rem 0;
+        font-size: 1rem;
+    }
+    .exp-right h2{
+        /* margin-top: .5rem ; */
+        font-size: 1rem;
+    }
+    .exp-right h3{
+        /* margin-top: .5rem ; */
+        font-size: 1rem;
+    }
+    .exp-right h4{
+        /* margin-top: .5rem ; */
+        font-size: 1rem;
+    }
+    .exp-right h5{
+        /* margin-right: .5rem;s */
+        font-size: 1rem;
+    }
+    .exp-left:hover{
+        cursor: pointer;
+    }
+    
+}

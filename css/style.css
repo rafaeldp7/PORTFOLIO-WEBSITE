@@ -1,0 +1,569 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Gothic:wdth@75..100&family=League+Spartan:wght@100..900&display=swap');
+*{
+    padding:0;
+    margin: 0;
+    font-family: 'league spartan','league gothic';
+
+
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(to right, #00C9FD 0%, #00C9FD 35%, #081B2A 35%, #081B2A 100%);
+    color: white;
+    min-height: 50vh;
+    width: 100%;
+}
+header{
+    /* position: absolute; */
+    width: 100%;
+}
+.navbar{
+    /* background: orange; */
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1%;
+    
+}
+.logo{
+    width: 180px;
+    cursor: pointer;
+    padding-left: 5%;
+}
+nav ul{
+    list-style:none;
+    width: 100%;
+    text-align: right;
+    padding-right: 5%;
+}
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+}
+nav ul li a{
+    font-family: 'league gothic';
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+    position: relative;
+    transition: .5s;
+
+}
+nav ul li a:hover,#active-page{
+    color: #00C9FD;
+}
+nav ul li a::after{
+    /* content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width: 0;
+    height: 100%;
+    background:#081b29;
+    z-index: -1;
+    transition: .5s; */
+
+    content:'';
+    width:0;
+    height: 3px;
+    background:#00C9FD;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: .5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+
+
+body main .main-background{
+    /* background-color: #081B2A; */
+    background-color: transparent;
+    display: inline-flex;
+    justify-content:center;
+    padding:0 5% 0 5%; /* top right bottom left*/
+    width:90%;
+
+    
+}
+
+.main-background .main-content-background{
+    /* background: linear-gradient(to right, #00C9FD 0%, #00C9FD 35%, #081B2A 35%, #081B2A 100%); */
+    background-color: #081B2A;
+    border-style: solid;
+    border-color: #00C9FD;
+    width: 100%;
+    min-height: 50vh;
+}
+
+.main-background .main-content-background .main-content{
+    width: 100%;
+
+}
+
+
+
+footer{
+    /* background: orange; */
+    padding: 10px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    bottom: 0;
+    
+}
+footer p{
+    font-size: 1rem;
+}
+
+p{
+    font-size: 2rem;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 10% 0 0 0 ;
+
+}
+
+.container-left{
+    /* background-color: pink; */
+    width: 60%;
+    align-items: center;
+    padding-left: 3%;
+}
+.container-left p{
+    color: white;
+    margin: 1rem 0;
+}
+
+.container-left h1{
+    color: #00C9FD;
+    font-size: 6rem;
+    padding: 0 0 5% 0;
+}
+/* button{
+    cursor: pointer;
+    margin-top: 1rem;
+    padding: .5rem 1rem;
+    background-color: #00C9FD;
+    border-radius: .5rem;
+    font-size: 2rem;
+} */
+button a{
+    font-weight: 600;
+}
+
+/* reference button din is at uiverse.io  */
+
+.container button, .about-me button {
+    margin: 1rem 0;
+    text-decoration: none;
+    position: relative;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #fff;
+    width: 9em;
+    height: 3em;
+    line-height: 2em;
+    text-align: center;
+    background: linear-gradient(90deg, #03a9f4, #4171f4, #3b5fff, #03a9f4);
+    background-size: 300%;
+    border-radius: 30px;
+    z-index: 1;
+
+  }
+  .container button a, .about-me button a{
+        font-family: 'league spartan';
+        font-weight: 600;
+    }
+  
+.container button:hover, .about-me button:hover {
+    animation: ani 8s linear infinite;
+    border: none;
+    
+  }
+  
+  @keyframes ani {
+    0% {
+      background-position: 0%;
+    }
+  
+    100% {
+      background-position: 400%;
+    }
+  }
+  
+  .container button:before, .about-me button:before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    z-index: -1;
+    background: linear-gradient(90deg, #03a9f4, #4171f4, #3b5fff, #03a9f4);
+    background-size: 400%;
+    border-radius: 35px;
+    transition: 1s;
+  }
+  
+  .container button:hover::before ,.about-me button:hover::before {
+    filter: blur(20px);
+    
+  }
+  
+  .container button:active,.about-me button:active {
+    background: linear-gradient(32deg, #03a9f4, #4171f4, #3b5fff, #03a9f4);
+  }
+  
+
+
+
+
+
+
+.container-right{
+    /* background-color: orange; */
+    width: 40%;
+
+    display: flex;
+    justify-content: center;
+
+}
+.container-right img{
+    width: 300px;
+    border: 1px solid #00C9FD;
+    border-radius: 1rem;
+
+}
+
+.about-me{
+    display: flex;
+    justify-content: space-between;
+    padding: 10% 0;
+    margin: 0 3%;
+}
+.about-left{
+    /* background-color: orange; */
+    width: 20%;
+    background-color: orange;
+    background-image: url(../images/dpRaf2.jpg);
+    background-position: center;
+    border-radius: 1rem;
+}
+.about-left img{
+    height: 350px;
+    display: none;
+}
+
+
+
+
+
+.about-right{
+    /* background-color: pink; */
+    width: 80%;
+    margin-left: 3%;
+}
+.about-right h2{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight:900;
+}
+.about-right h4{
+    font-size: 3rem;
+    
+}
+.about-right p{
+    margin: 1rem 0;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-bottom:  5%;
+}
+
+
+/*
+.button button{
+    padding: 5% 10%;
+} */
+
+/* button reference: uiverse.io :)) */
+.button button{
+    text-align: center;
+    clear: both;
+    width: 10em;
+    position: relative;
+    height: 3.5em;
+    border: 3px ridge #149CEA;
+    outline: none;
+    background-color: #081B2A;
+    color: white;
+    transition: 1s;
+    border-radius: 0.3em;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .button button::after {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 3%;
+    width: 95%;
+    height: 40%;
+    background-color: #081B2A;
+    transition: 0.5s;
+    transform-origin: center;
+  }
+  
+  .button button::before {
+    content: "";
+    transform-origin: center;
+    position: absolute;
+    top: 80%;
+    left: 3%;
+    width: 95%;
+    height: 40%;
+    background-color: #081B2A;
+    transition: 0.5s;
+  }
+  
+  .button button:hover::before, .button button:hover::after {
+    transform: scale(0)
+  }
+  
+  .button button:hover {
+    box-shadow: inset 0px 0px 25px #1479EA;
+  }
+
+
+
+
+
+
+
+@media (min-width:1800px) {
+    .logo{
+        width: 500px;
+        cursor: pointer;
+        padding-left: 5%;
+    }
+    nav ul li a{
+        font-size: 4rem;
+    }
+    footer p{
+        font-size: 2rem;
+    }
+
+
+    .container-left h1{
+        font-size: 7rem;
+    }
+
+
+}
+@media (max-width:1000px) {
+
+    nav ul li a{
+        font-size: 1.5rem;
+    }
+    .about-right h2{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        font-weight:900;
+    }
+    .about-right h4{
+        font-size: 2rem;
+        
+    }
+    .about-right p{
+        margin: 1rem 0;
+        font-size: 1.5rem;
+    }
+    .about-right{
+        width: 60%;
+    }
+    button a{
+        font-weight: 900;
+    }
+    .container{
+        /* background-color: red; */
+    }
+    footer{
+        width: 100%;
+        justify-content: right;
+    }
+    footer p{
+        text-align: center;
+        margin-right: 17%;
+        /* background-color: orange; */
+    }
+    .container-right img{
+        scale: 0.8;
+    }
+    .about-left{
+        width: 40%;
+    }
+}
+
+@media (max-width:600px) {
+    .container{
+        /* background-color: orange; */
+    }
+    nav ul{
+        margin: 0;
+        padding: 0;
+        margin-right: 5%;
+
+    }
+    nav ul li{
+        margin: 0 3px 0 0;
+        padding: 0;
+
+    }
+    nav ul li a{
+        font-size: 1rem;
+        margin: 0;
+        padding: 0;
+    }
+    .logo{
+        width: 100px;
+        padding: 0 20px;
+    }
+    footer{
+        width: 100%;
+    }
+    footer p{
+        font-size: 12px;
+        justify-content: right;
+        align-items:center;
+        text-align: center;
+    }
+
+    .main-content,.about-me{
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    .container,.about-me{
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 5% 0;
+        flex-direction: column-reverse;
+    }
+    .about-me{
+        flex-direction: column;
+    }
+    .about-left,.about-right{
+        width: 90%;
+    }
+    .about-left{
+        /* background-color: rebeccapurple; */
+        height: 50vh;
+        margin: 1rem 0;
+    }
+
+    .container-right img{
+        width: 200%;
+        margin: 0;
+    }
+    .button button{
+        padding: 0;
+        margin: 0;
+        font-size: 2rem;
+        font-weight: 600;
+    }
+    button,.button{
+        margin: 0;
+        padding: 0;
+    }
+    button a{
+        font-size: 1rem;
+        font-weight: 600;
+
+    }
+    .container-left{
+        padding:0;
+        width: 90%;
+
+        text-align: center;
+
+    }
+    .container-left h1{
+        font-size: 2.5rem;
+    }
+    p{
+        font-size: 1.5rem;
+    }
+
+    
+}
+@media (max-width:321px) {
+    .logo {
+        width: 80px;
+    }
+    nav ul{
+        margin: 0;
+        padding: 0;
+        margin-right: 5%;
+
+    }
+    nav ul li{
+        margin: 0 2px 0 0;
+        padding: 0;
+
+    }
+    nav ul li a{
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+    }
+    b{
+        color: #081B2A;
+        margin-right: 7px;
+    }
+    .container-left h1{
+        font-size: 2rem;
+    }
+    button {
+        margin: 0;
+        padding: 0 10px;
+        padding-bottom: 10px;
+
+    }
+    button a{
+        margin: 0;
+        padding: 0;
+    }
+    .button button{
+        font-size: 1.75rem;
+        padding: 10px 10px;
+    } 
+    .main-background .main-content-background{
+        background-color: hsl(0,0%,100%);
+    }
+}

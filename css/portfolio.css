@@ -1,0 +1,268 @@
+
+h1{
+    font-size: 3rem;
+    text-align: center;
+    margin: 1rem;
+}
+h2{
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+h4{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+p{
+    font-size: 1.5rem;
+}
+.portfolio{
+    display:flex;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.portfolio-container{
+    margin: 1rem 5%;
+    color: black;
+    background-color: #00C9FD ;
+    display: flex;
+
+
+    flex-grow: 1;
+
+    justify-content: space-between;
+
+
+}
+.portfolio-left{
+    width: 40%;
+    background-color: #0a7595;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+img:hover{
+    scale: 1.1;
+    transition: ease;
+}
+.portfolio-left img{
+    width: 95%;
+    margin: 1rem;
+}
+.portfolio-left .citizenReg{
+    width: 70%;
+
+}
+.portfolio-left .card{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.portfolio-left .mm-proj{
+    display: none;
+}
+
+
+.portfolio-left .card img, .portfolio-left .card div{
+    width: 20%;
+    /* background-color: aliceblue; */
+    border-width: 100px;
+}
+.portfolio-left .card {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    
+    /* background-color: blue; */
+}
+.portfolio-left .card img{
+    /* position: relative;
+    height: 80%;
+    width: 160px;
+    transition: ease-in; */
+    flex: 1 1 auto; /* Allow images to grow and shrink */
+    max-width: calc(100% - 40%); /* Set maximum width for each image */
+    height: auto; /* Maintain aspect ratio */
+    margin: 10px; /* Add spacing between images */
+    transition: flex 0.3s ease; /* Add smooth transition */
+}
+
+.portfolio-left .card img:hover{
+    /* z-index: 2;
+    width: 100%;
+    .portfolio-left .card .card-img:nth-child(1){
+        width: 2%;
+    } */
+    /* width: 100%; */
+    flex: 1 1 200%; /* Increase width of hovered image */
+}
+.portfolio-left .card .see-more{
+    text-decoration: underline;
+}
+
+
+
+
+.portfolio-left:hover{
+    /* cursor: pointer; */
+}
+
+.portfolio-right{
+    text-align: center;
+    margin: 1rem;
+    width: 60%;
+}
+button{
+    
+    padding: 1rem 2rem;
+    border-radius: 20px;
+
+    background-color: #00C9FD;
+    color: black;
+    margin-top: 1rem;
+    transition: .5s ease;
+    font-weight: 600;
+
+}
+
+button:hover{
+    background-color:#0a7595;
+    color: white;
+    cursor: pointer;
+    font-weight: 900;
+}
+
+
+
+
+
+@media (min-width:1500px) {
+    .portfolio-left{
+        
+    }
+    .portfolio-left img{
+        width: 100%;
+    }
+    h1{
+        font-size: 6rem;
+        text-align: center;
+        margin: 1rem;
+    }
+    h2{
+        font-size: 4rem;
+        margin: 1rem 0;
+    }
+    h4{
+        font-size: 2rem;
+        font-weight: 800;
+    }
+    p{
+        font-size: 2rem;
+        margin: 5rem 1rem;
+    }
+
+    .portfolio-container{
+
+        flex-grow: 1;
+    }
+    .portfolio-left .citizenReg{
+        width: 75%;
+        
+
+    }
+    .portfolio-right{
+        padding-bottom: 20px;
+    }
+}
+
+/* ipad mini */
+@media (max-width:800px) {
+    .portfolio-left img{
+        width: 50%;
+    }
+    .portfolio-left .citizenReg{
+        width: 30%;
+    }
+    h1{
+        font-size: 3.5rem;
+        text-align: center;
+        margin: 1rem;
+    }
+
+    h2{
+        font-size: 2.5rem;
+        margin: 1rem 0;
+    }
+    h4{
+        font-size: 2rem;
+        font-weight: 800;
+    }
+    p{
+        font-size: 2rem;
+        margin: 0 .5rem;
+    }
+    .portfolio-container{
+        flex-wrap: wrap;
+        flex-direction: column;
+        flex-grow: 1;
+    }
+    .portfolio-left,.portfolio-right{
+        width: 100%;
+        margin: 0;
+
+    }
+    .portfolio-left .card{
+        display: none;
+    }
+    .portfolio-left .mm-proj{
+        display: block;
+        width: 80%;
+    }
+    .portfolio-right{
+        padding-bottom: 20px;
+    }
+}
+@media (max-width:500px){
+    .portfolio-left img{
+        width: 50%;
+    }
+    .portfolio-left img.citizenReg{
+        width: 20%;
+        /* background-color: orange; */
+    }
+    
+        h1{
+            font-size: 2rem;
+            text-align: center;
+            margin: 1rem;
+        }
+        h2{
+            font-size: 1rem;
+            margin: 1rem 0;
+        }
+        h4{
+            font-size: 1rem;
+            font-weight: 800;
+        }
+        p{
+            font-size: 1rem;
+        }
+    
+    .portfolio-container{
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+    .portfolio-left, .portfolio-right{
+        width: 100%;
+        margin: 0;
+
+    }
+    .portfolio-right{
+        padding-bottom: 20px;
+    }
+}
